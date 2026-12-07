@@ -1,0 +1,1157 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.074
+ },
+ {
+  "word": "church",
+  "start": 0.114,
+  "end": 0.375
+ },
+ {
+  "word": "picnic",
+  "start": 0.415,
+  "end": 0.676
+ },
+ {
+  "word": "boat",
+  "start": 0.716,
+  "end": 0.902
+ },
+ {
+  "word": "carried",
+  "start": 0.942,
+  "end": 1.24
+ },
+ {
+  "word": "more",
+  "start": 1.28,
+  "end": 1.466
+ },
+ {
+  "word": "than",
+  "start": 1.506,
+  "end": 1.693
+ },
+ {
+  "word": "thirteen",
+  "start": 1.733,
+  "end": 2.068
+ },
+ {
+  "word": "hundred",
+  "start": 2.108,
+  "end": 2.406
+ },
+ {
+  "word": "people,",
+  "start": 2.446,
+  "end": 2.744
+ },
+ {
+  "word": "and",
+  "start": 2.784,
+  "end": 2.933
+ },
+ {
+  "word": "its",
+  "start": 2.973,
+  "end": 3.122
+ },
+ {
+  "word": "life",
+  "start": 3.162,
+  "end": 3.348
+ },
+ {
+  "word": "preservers",
+  "start": 3.388,
+  "end": 3.798
+ },
+ {
+  "word": "were",
+  "start": 3.838,
+  "end": 4.024
+ },
+ {
+  "word": "rotten.",
+  "start": 4.064,
+  "end": 4.362
+ },
+ {
+  "word": "When",
+  "start": 4.362,
+  "end": 4.562
+ },
+ {
+  "word": "fire",
+  "start": 4.602,
+  "end": 4.802
+ },
+ {
+  "word": "broke",
+  "start": 4.842,
+  "end": 5.083
+ },
+ {
+  "word": "out,",
+  "start": 5.123,
+  "end": 5.323
+ },
+ {
+  "word": "their",
+  "start": 5.363,
+  "end": 5.603
+ },
+ {
+  "word": "safety",
+  "start": 5.643,
+  "end": 5.923
+ },
+ {
+  "word": "equipment",
+  "start": 5.963,
+  "end": 6.364
+ },
+ {
+  "word": "fell",
+  "start": 6.404,
+  "end": 6.604
+ },
+ {
+  "word": "apart",
+  "start": 6.644,
+  "end": 6.884
+ },
+ {
+  "word": "in",
+  "start": 6.924,
+  "end": 7.044
+ },
+ {
+  "word": "their",
+  "start": 7.084,
+  "end": 7.325
+ },
+ {
+  "word": "hands.",
+  "start": 7.365,
+  "end": 7.645
+ },
+ {
+  "word": "On",
+  "start": 7.645,
+  "end": 7.776
+ },
+ {
+  "word": "the",
+  "start": 7.816,
+  "end": 7.992
+ },
+ {
+  "word": "fifteenth",
+  "start": 8.032,
+  "end": 8.47
+ },
+ {
+  "word": "of",
+  "start": 8.51,
+  "end": 8.641
+ },
+ {
+  "word": "June,",
+  "start": 8.681,
+  "end": 8.944
+ },
+ {
+  "word": "nineteen",
+  "start": 8.984,
+  "end": 9.378
+ },
+ {
+  "word": "oh",
+  "start": 9.418,
+  "end": 9.55
+ },
+ {
+  "word": "four,",
+  "start": 9.59,
+  "end": 9.853
+ },
+ {
+  "word": "families",
+  "start": 9.893,
+  "end": 10.287
+ },
+ {
+  "word": "boarded",
+  "start": 10.327,
+  "end": 10.677
+ },
+ {
+  "word": "the",
+  "start": 10.717,
+  "end": 10.893
+ },
+ {
+  "word": "paddle",
+  "start": 10.933,
+  "end": 11.239
+ },
+ {
+  "word": "steamer",
+  "start": 11.279,
+  "end": 11.63
+ },
+ {
+  "word": "General",
+  "start": 11.67,
+  "end": 12.02
+ },
+ {
+  "word": "Slocum",
+  "start": 12.06,
+  "end": 12.367
+ },
+ {
+  "word": "in",
+  "start": 12.407,
+  "end": 12.539
+ },
+ {
+  "word": "New",
+  "start": 12.579,
+  "end": 12.754
+ },
+ {
+  "word": "York.",
+  "start": 12.794,
+  "end": 13.057
+ },
+ {
+  "word": "Most",
+  "start": 13.057,
+  "end": 13.24
+ },
+ {
+  "word": "were",
+  "start": 13.28,
+  "end": 13.463
+ },
+ {
+  "word": "women",
+  "start": 13.503,
+  "end": 13.722
+ },
+ {
+  "word": "and",
+  "start": 13.762,
+  "end": 13.908
+ },
+ {
+  "word": "children,",
+  "start": 13.948,
+  "end": 14.314
+ },
+ {
+  "word": "sailing",
+  "start": 14.354,
+  "end": 14.647
+ },
+ {
+  "word": "up",
+  "start": 14.687,
+  "end": 14.797
+ },
+ {
+  "word": "the",
+  "start": 14.837,
+  "end": 14.983
+ },
+ {
+  "word": "East",
+  "start": 15.023,
+  "end": 15.206
+ },
+ {
+  "word": "River",
+  "start": 15.246,
+  "end": 15.465
+ },
+ {
+  "word": "for",
+  "start": 15.505,
+  "end": 15.652
+ },
+ {
+  "word": "a",
+  "start": 15.692,
+  "end": 15.765
+ },
+ {
+  "word": "Sunday",
+  "start": 15.805,
+  "end": 16.061
+ },
+ {
+  "word": "school",
+  "start": 16.101,
+  "end": 16.357
+ },
+ {
+  "word": "picnic.",
+  "start": 16.397,
+  "end": 16.69
+ },
+ {
+  "word": "Half",
+  "start": 16.69,
+  "end": 16.912
+ },
+ {
+  "word": "an",
+  "start": 16.952,
+  "end": 17.086
+ },
+ {
+  "word": "hour",
+  "start": 17.126,
+  "end": 17.348
+ },
+ {
+  "word": "out,",
+  "start": 17.388,
+  "end": 17.61
+ },
+ {
+  "word": "fire",
+  "start": 17.65,
+  "end": 17.873
+ },
+ {
+  "word": "started",
+  "start": 17.913,
+  "end": 18.269
+ },
+ {
+  "word": "in",
+  "start": 18.309,
+  "end": 18.442
+ },
+ {
+  "word": "a",
+  "start": 18.482,
+  "end": 18.571
+ },
+ {
+  "word": "lamp",
+  "start": 18.611,
+  "end": 18.834
+ },
+ {
+  "word": "room",
+  "start": 18.874,
+  "end": 19.096
+ },
+ {
+  "word": "among",
+  "start": 19.136,
+  "end": 19.403
+ },
+ {
+  "word": "straw,",
+  "start": 19.443,
+  "end": 19.755
+ },
+ {
+  "word": "oily",
+  "start": 19.795,
+  "end": 20.017
+ },
+ {
+  "word": "rags",
+  "start": 20.057,
+  "end": 20.28
+ },
+ {
+  "word": "and",
+  "start": 20.32,
+  "end": 20.497
+ },
+ {
+  "word": "lamp",
+  "start": 20.537,
+  "end": 20.76
+ },
+ {
+  "word": "oil.",
+  "start": 20.8,
+  "end": 21.022
+ },
+ {
+  "word": "The",
+  "start": 21.022,
+  "end": 21.181
+ },
+ {
+  "word": "crew",
+  "start": 21.221,
+  "end": 21.419
+ },
+ {
+  "word": "had",
+  "start": 21.459,
+  "end": 21.617
+ },
+ {
+  "word": "never",
+  "start": 21.657,
+  "end": 21.894
+ },
+ {
+  "word": "held",
+  "start": 21.934,
+  "end": 22.132
+ },
+ {
+  "word": "a",
+  "start": 22.172,
+  "end": 22.251
+ },
+ {
+  "word": "fire",
+  "start": 22.291,
+  "end": 22.489
+ },
+ {
+  "word": "drill,",
+  "start": 22.529,
+  "end": 22.806
+ },
+ {
+  "word": "the",
+  "start": 22.846,
+  "end": 23.005
+ },
+ {
+  "word": "hoses",
+  "start": 23.045,
+  "end": 23.282
+ },
+ {
+  "word": "burst,",
+  "start": 23.322,
+  "end": 23.599
+ },
+ {
+  "word": "and",
+  "start": 23.639,
+  "end": 23.797
+ },
+ {
+  "word": "Captain",
+  "start": 23.837,
+  "end": 24.154
+ },
+ {
+  "word": "William",
+  "start": 24.194,
+  "end": 24.511
+ },
+ {
+  "word": "Van",
+  "start": 24.551,
+  "end": 24.709
+ },
+ {
+  "word": "Schaick",
+  "start": 24.749,
+  "end": 25.065
+ },
+ {
+  "word": "was",
+  "start": 25.105,
+  "end": 25.264
+ },
+ {
+  "word": "not",
+  "start": 25.304,
+  "end": 25.462
+ },
+ {
+  "word": "told",
+  "start": 25.502,
+  "end": 25.7
+ },
+ {
+  "word": "for",
+  "start": 25.74,
+  "end": 25.898
+ },
+ {
+  "word": "ten",
+  "start": 25.938,
+  "end": 26.096
+ },
+ {
+  "word": "minutes.",
+  "start": 26.136,
+  "end": 26.493
+ },
+ {
+  "word": "He",
+  "start": 26.493,
+  "end": 26.615
+ },
+ {
+  "word": "steered",
+  "start": 26.655,
+  "end": 26.983
+ },
+ {
+  "word": "for",
+  "start": 27.023,
+  "end": 27.187
+ },
+ {
+  "word": "North",
+  "start": 27.227,
+  "end": 27.473
+ },
+ {
+  "word": "Brother",
+  "start": 27.513,
+  "end": 27.84
+ },
+ {
+  "word": "Island,",
+  "start": 27.88,
+  "end": 28.208
+ },
+ {
+  "word": "but",
+  "start": 28.248,
+  "end": 28.412
+ },
+ {
+  "word": "the",
+  "start": 28.452,
+  "end": 28.615
+ },
+ {
+  "word": "wind",
+  "start": 28.655,
+  "end": 28.86
+ },
+ {
+  "word": "fanned",
+  "start": 28.9,
+  "end": 29.187
+ },
+ {
+  "word": "flames",
+  "start": 29.227,
+  "end": 29.513
+ },
+ {
+  "word": "through",
+  "start": 29.553,
+  "end": 29.881
+ },
+ {
+  "word": "the",
+  "start": 29.921,
+  "end": 30.085
+ },
+ {
+  "word": "wooden",
+  "start": 30.125,
+  "end": 30.411
+ },
+ {
+  "word": "decks.",
+  "start": 30.451,
+  "end": 30.738
+ },
+ {
+  "word": "Lifeboats",
+  "start": 30.738,
+  "end": 31.245
+ },
+ {
+  "word": "were",
+  "start": 31.285,
+  "end": 31.538
+ },
+ {
+  "word": "stuck",
+  "start": 31.578,
+  "end": 31.882
+ },
+ {
+  "word": "fast,",
+  "start": 31.922,
+  "end": 32.226
+ },
+ {
+  "word": "some",
+  "start": 32.266,
+  "end": 32.519
+ },
+ {
+  "word": "wired",
+  "start": 32.559,
+  "end": 32.863
+ },
+ {
+  "word": "and",
+  "start": 32.903,
+  "end": 33.106
+ },
+ {
+  "word": "painted",
+  "start": 33.146,
+  "end": 33.551
+ },
+ {
+  "word": "in",
+  "start": 33.591,
+  "end": 33.743
+ },
+ {
+  "word": "place.",
+  "start": 33.783,
+  "end": 34.138
+ },
+ {
+  "word": "Life",
+  "start": 34.138,
+  "end": 34.374
+ },
+ {
+  "word": "preservers",
+  "start": 34.414,
+  "end": 34.935
+ },
+ {
+  "word": "made",
+  "start": 34.975,
+  "end": 35.212
+ },
+ {
+  "word": "thirteen",
+  "start": 35.252,
+  "end": 35.678
+ },
+ {
+  "word": "years",
+  "start": 35.718,
+  "end": 36.002
+ },
+ {
+  "word": "earlier",
+  "start": 36.042,
+  "end": 36.42
+ },
+ {
+  "word": "split",
+  "start": 36.46,
+  "end": 36.744
+ },
+ {
+  "word": "open,",
+  "start": 36.784,
+  "end": 37.068
+ },
+ {
+  "word": "spilling",
+  "start": 37.108,
+  "end": 37.534
+ },
+ {
+  "word": "powdered",
+  "start": 37.574,
+  "end": 38.001
+ },
+ {
+  "word": "cork.",
+  "start": 38.041,
+  "end": 38.325
+ },
+ {
+  "word": "Luckily,",
+  "start": 38.325,
+  "end": 38.688
+ },
+ {
+  "word": "rescue",
+  "start": 38.728,
+  "end": 39.011
+ },
+ {
+  "word": "boats",
+  "start": 39.051,
+  "end": 39.293
+ },
+ {
+  "word": "and",
+  "start": 39.333,
+  "end": 39.495
+ },
+ {
+  "word": "people",
+  "start": 39.535,
+  "end": 39.817
+ },
+ {
+  "word": "on",
+  "start": 39.857,
+  "end": 39.979
+ },
+ {
+  "word": "shore",
+  "start": 40.019,
+  "end": 40.261
+ },
+ {
+  "word": "pulled",
+  "start": 40.301,
+  "end": 40.584
+ },
+ {
+  "word": "hundreds",
+  "start": 40.624,
+  "end": 40.987
+ },
+ {
+  "word": "from",
+  "start": 41.027,
+  "end": 41.229
+ },
+ {
+  "word": "the",
+  "start": 41.269,
+  "end": 41.431
+ },
+ {
+  "word": "river.",
+  "start": 41.471,
+  "end": 41.753
+ },
+ {
+  "word": "Unluckily,",
+  "start": 41.753,
+  "end": 42.33
+ },
+ {
+  "word": "for",
+  "start": 42.37,
+  "end": 42.579
+ },
+ {
+  "word": "far",
+  "start": 42.619,
+  "end": 42.829
+ },
+ {
+  "word": "too",
+  "start": 42.869,
+  "end": 43.079
+ },
+ {
+  "word": "many",
+  "start": 43.119,
+  "end": 43.381
+ },
+ {
+  "word": "families,",
+  "start": 43.421,
+  "end": 43.945
+ },
+ {
+  "word": "help",
+  "start": 43.985,
+  "end": 44.247
+ },
+ {
+  "word": "came",
+  "start": 44.287,
+  "end": 44.549
+ },
+ {
+  "word": "too",
+  "start": 44.589,
+  "end": 44.798
+ },
+ {
+  "word": "late.",
+  "start": 44.838,
+  "end": 45.153
+ },
+ {
+  "word": "Safety",
+  "start": 45.153,
+  "end": 45.5
+ },
+ {
+  "word": "gear",
+  "start": 45.54,
+  "end": 45.789
+ },
+ {
+  "word": "is",
+  "start": 45.829,
+  "end": 45.977
+ },
+ {
+  "word": "like",
+  "start": 46.017,
+  "end": 46.266
+ },
+ {
+  "word": "an",
+  "start": 46.306,
+  "end": 46.455
+ },
+ {
+  "word": "umbrella",
+  "start": 46.495,
+  "end": 46.941
+ },
+ {
+  "word": "in",
+  "start": 46.981,
+  "end": 47.13
+ },
+ {
+  "word": "a",
+  "start": 47.17,
+  "end": 47.27
+ },
+ {
+  "word": "closet.",
+  "start": 47.31,
+  "end": 47.707
+ },
+ {
+  "word": "If",
+  "start": 47.707,
+  "end": 47.839
+ },
+ {
+  "word": "nobody",
+  "start": 47.879,
+  "end": 48.186
+ },
+ {
+  "word": "opens",
+  "start": 48.226,
+  "end": 48.49
+ },
+ {
+  "word": "it",
+  "start": 48.53,
+  "end": 48.662
+ },
+ {
+  "word": "for",
+  "start": 48.702,
+  "end": 48.878
+ },
+ {
+  "word": "thirteen",
+  "start": 48.918,
+  "end": 49.313
+ },
+ {
+  "word": "years,",
+  "start": 49.353,
+  "end": 49.661
+ },
+ {
+  "word": "it",
+  "start": 49.701,
+  "end": 49.833
+ },
+ {
+  "word": "may",
+  "start": 49.873,
+  "end": 50.049
+ },
+ {
+  "word": "be",
+  "start": 50.089,
+  "end": 50.221
+ },
+ {
+  "word": "only",
+  "start": 50.261,
+  "end": 50.48
+ },
+ {
+  "word": "cloth",
+  "start": 50.52,
+  "end": 50.784
+ },
+ {
+  "word": "and",
+  "start": 50.824,
+  "end": 51.0
+ },
+ {
+  "word": "dust",
+  "start": 51.04,
+  "end": 51.26
+ },
+ {
+  "word": "when",
+  "start": 51.3,
+  "end": 51.519
+ },
+ {
+  "word": "rain",
+  "start": 51.559,
+  "end": 51.779
+ },
+ {
+  "word": "comes.",
+  "start": 51.819,
+  "end": 52.127
+ },
+ {
+  "word": "About",
+  "start": 52.127,
+  "end": 52.394
+ },
+ {
+  "word": "one",
+  "start": 52.434,
+  "end": 52.612
+ },
+ {
+  "word": "thousand",
+  "start": 52.652,
+  "end": 53.052
+ },
+ {
+  "word": "and",
+  "start": 53.092,
+  "end": 53.27
+ },
+ {
+  "word": "twenty-one",
+  "start": 53.31,
+  "end": 53.799
+ },
+ {
+  "word": "people",
+  "start": 53.839,
+  "end": 54.15
+ },
+ {
+  "word": "died,",
+  "start": 54.19,
+  "end": 54.457
+ },
+ {
+  "word": "mostly",
+  "start": 54.497,
+  "end": 54.809
+ },
+ {
+  "word": "women",
+  "start": 54.849,
+  "end": 55.116
+ },
+ {
+  "word": "and",
+  "start": 55.156,
+  "end": 55.333
+ },
+ {
+  "word": "children.",
+  "start": 55.373,
+  "end": 55.818
+ },
+ {
+  "word": "Van",
+  "start": 55.818,
+  "end": 55.98
+ },
+ {
+  "word": "Schaick",
+  "start": 56.02,
+  "end": 56.345
+ },
+ {
+  "word": "was",
+  "start": 56.385,
+  "end": 56.547
+ },
+ {
+  "word": "convicted",
+  "start": 56.587,
+  "end": 56.993
+ },
+ {
+  "word": "of",
+  "start": 57.033,
+  "end": 57.155
+ },
+ {
+  "word": "criminal",
+  "start": 57.195,
+  "end": 57.56
+ },
+ {
+  "word": "negligence,",
+  "start": 57.6,
+  "end": 58.087
+ },
+ {
+  "word": "and",
+  "start": 58.127,
+  "end": 58.289
+ },
+ {
+  "word": "America",
+  "start": 58.329,
+  "end": 58.654
+ },
+ {
+  "word": "tightened",
+  "start": 58.694,
+  "end": 59.1
+ },
+ {
+  "word": "its",
+  "start": 59.14,
+  "end": 59.302
+ },
+ {
+  "word": "steamboat",
+  "start": 59.342,
+  "end": 59.748
+ },
+ {
+  "word": "safety",
+  "start": 59.788,
+  "end": 60.072
+ },
+ {
+  "word": "laws.",
+  "start": 60.112,
+  "end": 60.355
+ },
+ {
+  "word": "The",
+  "start": 60.355,
+  "end": 60.533
+ },
+ {
+  "word": "General",
+  "start": 60.573,
+  "end": 60.927
+ },
+ {
+  "word": "Slocum",
+  "start": 60.967,
+  "end": 61.278
+ },
+ {
+  "word": "had",
+  "start": 61.318,
+  "end": 61.495
+ },
+ {
+  "word": "carried",
+  "start": 61.535,
+  "end": 61.89
+ },
+ {
+  "word": "families",
+  "start": 61.93,
+  "end": 62.329
+ },
+ {
+  "word": "to",
+  "start": 62.369,
+  "end": 62.502
+ },
+ {
+  "word": "a",
+  "start": 62.542,
+  "end": 62.631
+ },
+ {
+  "word": "picnic.",
+  "start": 62.671,
+  "end": 63.026
+ },
+ {
+  "word": "After",
+  "start": 63.026,
+  "end": 63.287
+ },
+ {
+  "word": "that",
+  "start": 63.327,
+  "end": 63.545
+ },
+ {
+  "word": "June",
+  "start": 63.585,
+  "end": 63.803
+ },
+ {
+  "word": "morning,",
+  "start": 63.843,
+  "end": 64.236
+ },
+ {
+  "word": "rotten",
+  "start": 64.276,
+  "end": 64.581
+ },
+ {
+  "word": "safety",
+  "start": 64.621,
+  "end": 64.926
+ },
+ {
+  "word": "gear",
+  "start": 64.966,
+  "end": 65.184
+ },
+ {
+  "word": "could",
+  "start": 65.224,
+  "end": 65.486
+ },
+ {
+  "word": "never",
+  "start": 65.526,
+  "end": 65.787
+ },
+ {
+  "word": "be",
+  "start": 65.827,
+  "end": 65.958
+ },
+ {
+  "word": "called",
+  "start": 65.998,
+  "end": 66.303
+ },
+ {
+  "word": "good",
+  "start": 66.343,
+  "end": 66.561
+ },
+ {
+  "word": "enough.",
+  "start": 66.601,
+  "end": 66.95
+ }
+]

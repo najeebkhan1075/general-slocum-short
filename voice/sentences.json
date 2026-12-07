@@ -1,0 +1,126 @@
+{
+ "full_duration": 66.950125,
+ "sentence_sum_raw": 68.018748,
+ "scale": 0.9842892874182276,
+ "sentences": [
+  {
+   "sentence": "A church picnic boat carried more than thirteen hundred people, and its life preservers were rotten.",
+   "start": 0.0,
+   "end": 4.362,
+   "duration": 4.362,
+   "words": 16
+  },
+  {
+   "sentence": "When fire broke out, their safety equipment fell apart in their hands.",
+   "start": 4.362,
+   "end": 7.645,
+   "duration": 3.283,
+   "words": 12
+  },
+  {
+   "sentence": "On the fifteenth of June, nineteen oh four, families boarded the paddle steamer General Slocum in New York.",
+   "start": 7.645,
+   "end": 13.057,
+   "duration": 5.412,
+   "words": 18
+  },
+  {
+   "sentence": "Most were women and children, sailing up the East River for a Sunday school picnic.",
+   "start": 13.057,
+   "end": 16.69,
+   "duration": 3.633,
+   "words": 15
+  },
+  {
+   "sentence": "Half an hour out, fire started in a lamp room among straw, oily rags and lamp oil.",
+   "start": 16.69,
+   "end": 21.022,
+   "duration": 4.333,
+   "words": 17
+  },
+  {
+   "sentence": "The crew had never held a fire drill, the hoses burst, and Captain William Van Schaick was not told for ten minutes.",
+   "start": 21.022,
+   "end": 26.493,
+   "duration": 5.47,
+   "words": 22
+  },
+  {
+   "sentence": "He steered for North Brother Island, but the wind fanned flames through the wooden decks.",
+   "start": 26.493,
+   "end": 30.738,
+   "duration": 4.245,
+   "words": 15
+  },
+  {
+   "sentence": "Lifeboats were stuck fast, some wired and painted in place.",
+   "start": 30.738,
+   "end": 34.138,
+   "duration": 3.4,
+   "words": 10
+  },
+  {
+   "sentence": "Life preservers made thirteen years earlier split open, spilling powdered cork.",
+   "start": 34.138,
+   "end": 38.325,
+   "duration": 4.187,
+   "words": 11
+  },
+  {
+   "sentence": "Luckily, rescue boats and people on shore pulled hundreds from the river.",
+   "start": 38.325,
+   "end": 41.753,
+   "duration": 3.429,
+   "words": 12
+  },
+  {
+   "sentence": "Unluckily, for far too many families, help came too late.",
+   "start": 41.753,
+   "end": 45.153,
+   "duration": 3.4,
+   "words": 10
+  },
+  {
+   "sentence": "Safety gear is like an umbrella in a closet.",
+   "start": 45.153,
+   "end": 47.707,
+   "duration": 2.554,
+   "words": 9
+  },
+  {
+   "sentence": "If nobody opens it for thirteen years, it may be only cloth and dust when rain comes.",
+   "start": 47.707,
+   "end": 52.127,
+   "duration": 4.42,
+   "words": 17
+  },
+  {
+   "sentence": "About one thousand and twenty-one people died, mostly women and children.",
+   "start": 52.127,
+   "end": 55.818,
+   "duration": 3.691,
+   "words": 11
+  },
+  {
+   "sentence": "Van Schaick was convicted of criminal negligence, and America tightened its steamboat safety laws.",
+   "start": 55.818,
+   "end": 60.355,
+   "duration": 4.537,
+   "words": 14
+  },
+  {
+   "sentence": "The General Slocum had carried families to a picnic.",
+   "start": 60.355,
+   "end": 63.026,
+   "duration": 2.67,
+   "words": 9
+  },
+  {
+   "sentence": "After that June morning, rotten safety gear could never be called good enough.",
+   "start": 63.026,
+   "end": 66.95,
+   "duration": 3.925,
+   "words": 13
+  }
+ ]
+}

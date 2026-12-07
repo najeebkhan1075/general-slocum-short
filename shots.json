@@ -1,0 +1,56 @@
+{
+ "duration_s": 66.95,
+ "flash": [
+  229,
+  233
+ ],
+ "fps": 30,
+ "note": "1 hook crowded paddle steamer golden, 2 dock boarding families, 3 underway East River deck, 4 lamp-room fire grows deck, 5 distant burning steamer lifeboats/preservers, 6 rescue boats shore, 7 umbrella analogy park, 8 inquiry toll conviction laws, 9 memorial wreath callback golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 229
+  },
+  {
+   "id": 2,
+   "a": 229,
+   "b": 392
+  },
+  {
+   "id": 3,
+   "a": 392,
+   "b": 501
+  },
+  {
+   "id": 4,
+   "a": 501,
+   "b": 922
+  },
+  {
+   "id": 5,
+   "a": 922,
+   "b": 1150
+  },
+  {
+   "id": 6,
+   "a": 1150,
+   "b": 1355
+  },
+  {
+   "id": 7,
+   "a": 1355,
+   "b": 1564
+  },
+  {
+   "id": 8,
+   "a": 1564,
+   "b": 1811
+  },
+  {
+   "id": 9,
+   "a": 1811,
+   "b": 2009
+  }
+ ]
+}
