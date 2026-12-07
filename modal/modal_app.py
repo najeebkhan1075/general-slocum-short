@@ -129,6 +129,7 @@ def zip_frames() -> str:
     frames can be downloaded as one file (modal volume get only fetches a
     single file for a folder path). Returns the zip path and frame count."""
     import zipfile, os, glob
+    vol.reload()
     frames = sorted(glob.glob("/data/frames/element-*.jpeg"))
     print(f"zipping {len(frames)} frames")
     with zipfile.ZipFile("/data/frames.zip", "w", zipfile.ZIP_STORED) as z:
@@ -145,14 +146,18 @@ def stitch_and_mux() -> str:
     BEFORE -i), mux audio/mix.wav with -map 0:v:0 -map 1:a:0 WITHOUT -shortest,
     run short_qa.py, verify 1440x2560, 30 fps, ~66.95 s. Returns the final mp4
     path on the Volume."""
-    import subprocess
+    import subprocess, os
+    vol.reload()
+    print("frames visible:", len([f for f in os.listdir("/data/frames") if f.startswith("element-")]))
     script = f"""
 set -e
 cd {PROJECT_DIR}
 # STITCH LESSON (Mississippi 2026-12-06): the concat demuxer with -framerate
 # AFTER -i produced 25 fps / truncated ending. Encode with the image2 demuxer
 # and -framerate 30 BEFORE -i, and mux WITHOUT -shortest so the ending is kept.
-ffmpeg -y -v error -framerate 30 -i /data/frames/element-%d.jpeg -c:v libx264 -crf 16 -pix_fmt yuv420p /data/general-slocum-silent.mp4
+python3 -c "import os,re,shutil; os.makedirs('/tmp/norm',exist_ok=True); [shutil.copy('/data/frames/'+f,'/tmp/norm/frame-%04d.jpeg'%int(re.search(r'(\d+)',f).group(1))) for f in os.listdir('/data/frames') if f.startswith('element-')]"
+ls /tmp/norm | wc -l
+ffmpeg -y -v error -framerate 30 -start_number 0 -i /tmp/norm/frame-%04d.jpeg -c:v libx264 -crf 16 -pix_fmt yuv420p /data/general-slocum-silent.mp4
 ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of default=noprint_wrappers=1:nokey=1 /data/general-slocum-silent.mp4 | tr -dc '0-9' | xargs -I{{}} echo "silent frames: {{}}"
 ffmpeg -y -v error -i /data/general-slocum-silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k /data/general-slocum-final.mp4
 ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate -of default=nw=1 /data/general-slocum-final.mp4
